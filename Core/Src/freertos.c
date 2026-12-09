@@ -147,6 +147,8 @@ void StartLEDTask(void *argument)
   for(;;)
   {
     osDelay(1);
+    HAL_GPIO_TogglePin(GPIOC,GPIO_PIN_5);
+    osDelay(500);
   }
   /* USER CODE END StartLEDTask */
 }

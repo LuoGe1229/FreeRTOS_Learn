@@ -72,3 +72,8 @@
 1308	1667	8185051438684699	FreeRTOS_Learn.elf	a3b9314baa3a56b2
 4	103	8185051793651722	CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj	1dd40d1594653f4a
 103	291	8185051794642790	FreeRTOS_Learn.elf	a3b9314baa3a56b2
+40	731	8185056213810136	CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj	1dd40d1594653f4a
+731	1296	8185056220725111	FreeRTOS_Learn.elf	a3b9314baa3a56b2
+12	106	8185058335803113	CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj	f25e96de5596fe2d
+17	112	8185058335862187	CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj	1dd40d1594653f4a
+112	278	8185058336812341	FreeRTOS_Learn.elf	a3b9314baa3a56b2

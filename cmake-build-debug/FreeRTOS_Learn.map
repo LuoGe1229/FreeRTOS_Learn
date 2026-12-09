@@ -185,6 +185,8 @@ Discarded input sections
                 0x00000000       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .text.HAL_GetTickFreq
                 0x00000000        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .text.HAL_Delay
+                0x00000000       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .text.HAL_SuspendTick
                 0x00000000        0xe CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
  .text.HAL_ResumeTick
@@ -1733,7 +1735,7 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
                 0x08000000                g_pfnVectors
                 0x08000188                        . = ALIGN (0x4)
 
-.text           0x08000190     0x33c8
+.text           0x08000190     0x33a8
                 0x08000190                        . = ALIGN (0x4)
  *(.text)
  .text          0x08000190       0x30 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
@@ -1753,32 +1755,31 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  .text.frame_dummy
                 0x08000360       0x24 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .text.StartLEDTask
-                0x08000384        0xa CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x08000384       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
                 0x08000384                StartLEDTask
  .text.vApplicationStackOverflowHook
-                0x0800038e        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
-                0x0800038e                vApplicationStackOverflowHook
+                0x080003a4        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x080003a4                vApplicationStackOverflowHook
  .text.vApplicationMallocFailedHook
-                0x08000390        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
-                0x08000390                vApplicationMallocFailedHook
- *fill*         0x08000392        0x2 
+                0x080003a6        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x080003a6                vApplicationMallocFailedHook
  .text.MX_FREERTOS_Init
-                0x08000394       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
-                0x08000394                MX_FREERTOS_Init
+                0x080003a8       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x080003a8                MX_FREERTOS_Init
  .text.MX_GPIO_Init
-                0x080003b4       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
-                0x080003b4                MX_GPIO_Init
+                0x080003c8       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
+                0x080003c8                MX_GPIO_Init
  .text.HAL_TIM_PeriodElapsedCallback
-                0x08000430       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
-                0x08000430                HAL_TIM_PeriodElapsedCallback
+                0x08000444       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+                0x08000444                HAL_TIM_PeriodElapsedCallback
  .text.Error_Handler
-                0x08000448        0x4 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
-                0x08000448                Error_Handler
+                0x0800045c        0x4 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+                0x0800045c                Error_Handler
  .text.SystemClock_Config
-                0x0800044c       0xa8 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
-                0x0800044c                SystemClock_Config
- .text.main     0x080004f4       0x30 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
-                0x080004f4                main
+                0x08000460       0xa8 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+                0x08000460                SystemClock_Config
+ .text.main     0x08000508       0x1c CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+                0x08000508                main
  .text.HAL_MspInit
                 0x08000524       0x44 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
                 0x08000524                HAL_MspInit
@@ -1902,420 +1903,417 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  .text.HAL_GetTick
                 0x080006dc        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
                 0x080006dc                HAL_GetTick
- .text.HAL_Delay
-                0x080006e8       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
-                0x080006e8                HAL_Delay
  .text.__NVIC_EnableIRQ
-                0x08000710       0x1c CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080006e8       0x1c CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.__NVIC_SetPriority
-                0x0800072c       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08000704       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
  .text.NVIC_EncodePriority
-                0x08000754       0x3e CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- *fill*         0x08000792        0x2 
+                0x0800072c       0x3e CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ *fill*         0x0800076a        0x2 
  .text.HAL_NVIC_SetPriorityGrouping
-                0x08000794       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x08000794                HAL_NVIC_SetPriorityGrouping
+                0x0800076c       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x0800076c                HAL_NVIC_SetPriorityGrouping
  .text.HAL_NVIC_SetPriority
-                0x080007b8       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x080007b8                HAL_NVIC_SetPriority
+                0x08000790       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x08000790                HAL_NVIC_SetPriority
  .text.HAL_NVIC_EnableIRQ
-                0x080007d8        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
-                0x080007d8                HAL_NVIC_EnableIRQ
+                0x080007b0        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+                0x080007b0                HAL_NVIC_EnableIRQ
  .text.HAL_GPIO_Init
-                0x080007e0      0x1ec CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x080007e0                HAL_GPIO_Init
+                0x080007b8      0x1ec CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080007b8                HAL_GPIO_Init
  .text.HAL_GPIO_WritePin
-                0x080009cc        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x080009cc                HAL_GPIO_WritePin
+                0x080009a4        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080009a4                HAL_GPIO_WritePin
  .text.HAL_GPIO_TogglePin
-                0x080009d8       0x12 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
-                0x080009d8                HAL_GPIO_TogglePin
- *fill*         0x080009ea        0x2 
+                0x080009b0       0x12 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+                0x080009b0                HAL_GPIO_TogglePin
+ *fill*         0x080009c2        0x2 
  .text.HAL_RCC_OscConfig
-                0x080009ec      0x3f8 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x080009ec                HAL_RCC_OscConfig
+                0x080009c4      0x3f8 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x080009c4                HAL_RCC_OscConfig
  .text.HAL_RCC_GetSysClockFreq
-                0x08000de4       0xdc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08000de4                HAL_RCC_GetSysClockFreq
+                0x08000dbc       0xdc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08000dbc                HAL_RCC_GetSysClockFreq
  .text.HAL_RCC_ClockConfig
-                0x08000ec0      0x160 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08000ec0                HAL_RCC_ClockConfig
+                0x08000e98      0x160 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08000e98                HAL_RCC_ClockConfig
  .text.HAL_RCC_GetHCLKFreq
-                0x08001020        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x08001020                HAL_RCC_GetHCLKFreq
+                0x08000ff8        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08000ff8                HAL_RCC_GetHCLKFreq
  .text.HAL_RCC_GetPCLK1Freq
-                0x0800102c       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x0800102c                HAL_RCC_GetPCLK1Freq
+                0x08001004       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08001004                HAL_RCC_GetPCLK1Freq
  .text.HAL_RCC_GetClockConfig
-                0x0800104c       0x3c CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
-                0x0800104c                HAL_RCC_GetClockConfig
+                0x08001024       0x3c CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+                0x08001024                HAL_RCC_GetClockConfig
  .text.HAL_TIM_Base_MspInit
-                0x08001088        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001088                HAL_TIM_Base_MspInit
- *fill*         0x0800108a        0x2 
+                0x08001060        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x08001060                HAL_TIM_Base_MspInit
+ *fill*         0x08001062        0x2 
  .text.HAL_TIM_Base_Start_IT
-                0x0800108c       0x84 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x0800108c                HAL_TIM_Base_Start_IT
+                0x08001064       0x84 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x08001064                HAL_TIM_Base_Start_IT
  .text.HAL_TIM_OC_DelayElapsedCallback
-                0x08001110        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001110                HAL_TIM_OC_DelayElapsedCallback
+                0x080010e8        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x080010e8                HAL_TIM_OC_DelayElapsedCallback
  .text.HAL_TIM_IC_CaptureCallback
-                0x08001112        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001112                HAL_TIM_IC_CaptureCallback
+                0x080010ea        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x080010ea                HAL_TIM_IC_CaptureCallback
  .text.HAL_TIM_PWM_PulseFinishedCallback
-                0x08001114        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001114                HAL_TIM_PWM_PulseFinishedCallback
+                0x080010ec        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x080010ec                HAL_TIM_PWM_PulseFinishedCallback
  .text.HAL_TIM_TriggerCallback
-                0x08001116        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001116                HAL_TIM_TriggerCallback
+                0x080010ee        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x080010ee                HAL_TIM_TriggerCallback
  .text.HAL_TIM_IRQHandler
-                0x08001118      0x15e CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001118                HAL_TIM_IRQHandler
- *fill*         0x08001276        0x2 
+                0x080010f0      0x15e CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x080010f0                HAL_TIM_IRQHandler
+ *fill*         0x0800124e        0x2 
  .text.TIM_Base_SetConfig
-                0x08001278       0xd0 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001278                TIM_Base_SetConfig
+                0x08001250       0xd0 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x08001250                TIM_Base_SetConfig
  .text.HAL_TIM_Base_Init
-                0x08001348       0x58 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
-                0x08001348                HAL_TIM_Base_Init
+                0x08001320       0x58 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+                0x08001320                HAL_TIM_Base_Init
  .text.HAL_TIMEx_CommutCallback
-                0x080013a0        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
-                0x080013a0                HAL_TIMEx_CommutCallback
+                0x08001378        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+                0x08001378                HAL_TIMEx_CommutCallback
  .text.HAL_TIMEx_BreakCallback
-                0x080013a2        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
-                0x080013a2                HAL_TIMEx_BreakCallback
+                0x0800137a        0x2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+                0x0800137a                HAL_TIMEx_BreakCallback
  .text.SysTick_Handler
-                0x080013a4       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080013a4                SysTick_Handler
+                0x0800137c       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x0800137c                SysTick_Handler
  .text.osKernelInitialize
-                0x080013bc       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080013bc                osKernelInitialize
+                0x08001394       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x08001394                osKernelInitialize
  .text.osKernelStart
-                0x080013e0       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080013e0                osKernelStart
+                0x080013b8       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080013b8                osKernelStart
  .text.osThreadNew
-                0x08001418       0xb4 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08001418                osThreadNew
- .text.osDelay  0x080014cc       0x1c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080014cc                osDelay
+                0x080013f0       0xb4 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080013f0                osThreadNew
+ .text.osDelay  0x080014a4       0x1c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080014a4                osDelay
  .text.vApplicationGetIdleTaskMemory
-                0x080014e8       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x080014e8                vApplicationGetIdleTaskMemory
+                0x080014c0       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080014c0                vApplicationGetIdleTaskMemory
  .text.vApplicationGetTimerTaskMemory
-                0x08001500       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
-                0x08001500                vApplicationGetTimerTaskMemory
+                0x080014d8       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+                0x080014d8                vApplicationGetTimerTaskMemory
  .text.vListInitialise
-                0x08001518       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x08001518                vListInitialise
+                0x080014f0       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x080014f0                vListInitialise
  .text.vListInitialiseItem
-                0x0800152e        0x6 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x0800152e                vListInitialiseItem
+                0x08001506        0x6 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x08001506                vListInitialiseItem
  .text.vListInsertEnd
-                0x08001534       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x08001534                vListInsertEnd
+                0x0800150c       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x0800150c                vListInsertEnd
  .text.vListInsert
-                0x0800154a       0x32 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x0800154a                vListInsert
+                0x08001522       0x32 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x08001522                vListInsert
  .text.uxListRemove
-                0x0800157c       0x26 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
-                0x0800157c                uxListRemove
- *fill*         0x080015a2        0x2 
+                0x08001554       0x26 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+                0x08001554                uxListRemove
+ *fill*         0x0800157a        0x2 
  .text.prvTaskExitError
-                0x080015a4       0x40 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x0800157c       0x40 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
  .text.prvPortStartFirstTask
-                0x080015e4       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x080015bc       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
  .text.vPortEnableVFP
-                0x0800160c       0x14 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x080015e4       0x14 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
  .text.pxPortInitialiseStack
-                0x08001620       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x08001620                pxPortInitialiseStack
- *fill*         0x0800164c        0x4 
+                0x080015f8       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x080015f8                pxPortInitialiseStack
+ *fill*         0x08001624        0xc 
  .text.SVC_Handler
-                0x08001650       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x08001650                SVC_Handler
+                0x08001630       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001630                SVC_Handler
  .text.vPortEnterCritical
-                0x08001674       0x44 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x08001674                vPortEnterCritical
+                0x08001654       0x44 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001654                vPortEnterCritical
  .text.vPortExitCritical
-                0x080016b8       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x080016b8                vPortExitCritical
- *fill*         0x080016e4        0xc 
+                0x08001698       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001698                vPortExitCritical
+ *fill*         0x080016c4        0xc 
  .text.PendSV_Handler
-                0x080016f0       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x080016f0                PendSV_Handler
+                0x080016d0       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x080016d0                PendSV_Handler
  .text.xPortSysTickHandler
-                0x08001754       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x08001754                xPortSysTickHandler
+                0x08001734       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001734                xPortSysTickHandler
  .text.vPortSetupTimerInterrupt
-                0x08001780       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x08001780                vPortSetupTimerInterrupt
+                0x08001760       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001760                vPortSetupTimerInterrupt
  .text.xPortStartScheduler
-                0x080017a8      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x080017a8                xPortStartScheduler
+                0x08001788      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x08001788                xPortStartScheduler
  .text.vPortValidateInterruptPriority
-                0x080018c0       0x5c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
-                0x080018c0                vPortValidateInterruptPriority
+                0x080018a0       0x5c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+                0x080018a0                vPortValidateInterruptPriority
  .text.prvHeapInit
-                0x0800191c       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x080018fc       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
  .text.prvInsertBlockIntoFreeList
-                0x08001980       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08001960       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
  .text.pvPortMalloc
-                0x080019e4      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
-                0x080019e4                pvPortMalloc
+                0x080019c4      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x080019c4                pvPortMalloc
  .text.vPortFree
-                0x08001afc       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
-                0x08001afc                vPortFree
+                0x08001adc       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+                0x08001adc                vPortFree
  .text.prvIsQueueFull
-                0x08001b78       0x1e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001b58       0x1e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvIsQueueEmpty
-                0x08001b96       0x1a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001b76       0x1a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvCopyDataToQueue
-                0x08001bb0       0x76 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001b90       0x76 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvCopyDataFromQueue
-                0x08001c26       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001c06       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.prvUnlockQueue
-                0x08001c4a       0x6e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001c2a       0x6e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.xQueueGenericReset
-                0x08001cb8       0x84 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08001cb8                xQueueGenericReset
+                0x08001c98       0x84 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001c98                xQueueGenericReset
  .text.prvInitialiseNewQueue
-                0x08001d3c       0x22 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001d1c       0x22 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
  .text.xQueueGenericCreateStatic
-                0x08001d5e       0x94 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08001d5e                xQueueGenericCreateStatic
+                0x08001d3e       0x94 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001d3e                xQueueGenericCreateStatic
  .text.xQueueGenericSend
-                0x08001df2      0x188 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08001df2                xQueueGenericSend
+                0x08001dd2      0x188 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001dd2                xQueueGenericSend
  .text.xQueueGenericSendFromISR
-                0x08001f7a       0xce CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08001f7a                xQueueGenericSendFromISR
+                0x08001f5a       0xce CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08001f5a                xQueueGenericSendFromISR
  .text.xQueueReceive
-                0x08002048      0x15e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x08002048                xQueueReceive
- *fill*         0x080021a6        0x2 
+                0x08002028      0x15e CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002028                xQueueReceive
+ *fill*         0x08002186        0x2 
  .text.vQueueAddToRegistry
-                0x080021a8       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080021a8                vQueueAddToRegistry
+                0x08002188       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x08002188                vQueueAddToRegistry
  .text.vQueueWaitForMessageRestricted
-                0x080021d0       0x52 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
-                0x080021d0                vQueueWaitForMessageRestricted
- *fill*         0x08002222        0x2 
+                0x080021b0       0x52 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+                0x080021b0                vQueueWaitForMessageRestricted
+ *fill*         0x08002202        0x2 
  .text.prvResetNextTaskUnblockTime
-                0x08002224       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002204       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvInitialiseNewTask
-                0x08002250       0xa2 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- *fill*         0x080022f2        0x2 
+                0x08002230       0xa2 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ *fill*         0x080022d2        0x2 
  .text.prvInitialiseTaskLists
-                0x080022f4       0x68 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080022d4       0x68 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvAddNewTaskToReadyList
-                0x0800235c       0xac CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800233c       0xac CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvDeleteTCB
-                0x08002408       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080023e8       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvCheckTasksWaitingTermination
-                0x08002440       0x4c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002420       0x4c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvIdleTask
-                0x0800248c       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x0800246c       0x28 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.prvAddCurrentTaskToDelayedList
-                0x080024b4       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002494       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .text.xTaskCreateStatic
-                0x08002530       0x76 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002530                xTaskCreateStatic
+                0x08002510       0x76 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002510                xTaskCreateStatic
  .text.xTaskCreate
-                0x080025a6       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080025a6                xTaskCreate
- *fill*         0x0800260a        0x2 
+                0x08002586       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002586                xTaskCreate
+ *fill*         0x080025ea        0x2 
  .text.vTaskStartScheduler
-                0x0800260c       0x98 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x0800260c                vTaskStartScheduler
+                0x080025ec       0x98 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080025ec                vTaskStartScheduler
  .text.vTaskSuspendAll
-                0x080026a4       0x10 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080026a4                vTaskSuspendAll
+                0x08002684       0x10 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002684                vTaskSuspendAll
  .text.xTaskGetTickCount
-                0x080026b4        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080026b4                xTaskGetTickCount
+                0x08002694        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002694                xTaskGetTickCount
  .text.xTaskIncrementTick
-                0x080026c0      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080026c0                xTaskIncrementTick
+                0x080026a0      0x118 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080026a0                xTaskIncrementTick
  .text.xTaskResumeAll
-                0x080027d8       0xf8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080027d8                xTaskResumeAll
+                0x080027b8       0xf8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080027b8                xTaskResumeAll
  .text.vTaskDelay
-                0x080028d0       0x4c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080028d0                vTaskDelay
+                0x080028b0       0x4c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080028b0                vTaskDelay
  .text.vTaskSwitchContext
-                0x0800291c       0xcc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x0800291c                vTaskSwitchContext
+                0x080028fc       0xcc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080028fc                vTaskSwitchContext
  .text.vTaskPlaceOnEventList
-                0x080029e8       0x30 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x080029e8                vTaskPlaceOnEventList
+                0x080029c8       0x30 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080029c8                vTaskPlaceOnEventList
  .text.vTaskPlaceOnEventListRestricted
-                0x08002a18       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002a18                vTaskPlaceOnEventListRestricted
+                0x080029f8       0x38 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x080029f8                vTaskPlaceOnEventListRestricted
  .text.xTaskRemoveFromEventList
-                0x08002a50       0x8c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002a50                xTaskRemoveFromEventList
+                0x08002a30       0x8c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002a30                xTaskRemoveFromEventList
  .text.vTaskInternalSetTimeOutState
-                0x08002adc       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002adc                vTaskInternalSetTimeOutState
+                0x08002abc       0x18 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002abc                vTaskInternalSetTimeOutState
  .text.xTaskCheckForTimeOut
-                0x08002af4       0x88 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002af4                xTaskCheckForTimeOut
+                0x08002ad4       0x88 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002ad4                xTaskCheckForTimeOut
  .text.vTaskMissedYield
-                0x08002b7c        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002b7c                vTaskMissedYield
+                0x08002b5c        0xc CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002b5c                vTaskMissedYield
  .text.xTaskGetSchedulerState
-                0x08002b88       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002b88                xTaskGetSchedulerState
+                0x08002b68       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002b68                xTaskGetSchedulerState
  .text.xTaskPriorityDisinherit
-                0x08002ba8       0x90 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
-                0x08002ba8                xTaskPriorityDisinherit
+                0x08002b88       0x90 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08002b88                xTaskPriorityDisinherit
  .text.prvGetNextExpireTime
-                0x08002c38       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002c18       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvInsertTimerInActiveList
-                0x08002c58       0x48 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002c38       0x48 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvCheckForValidListAndQueue
-                0x08002ca0       0x70 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002c80       0x70 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.xTimerCreateTimerTask
-                0x08002d10       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
-                0x08002d10                xTimerCreateTimerTask
+                0x08002cf0       0x64 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002cf0                xTimerCreateTimerTask
  .text.xTimerGenericCommand
-                0x08002d74       0x6c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
-                0x08002d74                xTimerGenericCommand
+                0x08002d54       0x6c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002d54                xTimerGenericCommand
  .text.prvSwitchTimerLists
-                0x08002de0       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002dc0       0x7c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvSampleTimeNow
-                0x08002e5c       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002e3c       0x2c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvProcessExpiredTimer
-                0x08002e88       0x6c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002e68       0x6c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvProcessTimerOrBlockTask
-                0x08002ef4       0x74 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002ed4       0x74 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvProcessReceivedCommands
-                0x08002f68      0x10c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08002f48      0x10c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .text.prvTimerTask
-                0x08003074       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
- *fill*         0x0800308a        0x2 
+                0x08003054       0x16 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+ *fill*         0x0800306a        0x2 
  .text.__udivmoddi4
-                0x0800308c      0x2f8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x0800308c                __udivmoddi4
- .text.memset   0x08003384       0x9c D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
-                0x08003384                memset
+                0x0800306c      0x2f8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0800306c                __udivmoddi4
+ .text.memset   0x08003364       0x9c D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memset.o)
+                0x08003364                memset
  .text.__libc_init_array
-                0x08003420       0x50 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
-                0x08003420                __libc_init_array
+                0x08003400       0x50 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-init.o)
+                0x08003400                __libc_init_array
  .text.__retarget_lock_acquire_recursive
-                0x08003470        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
-                0x08003470                __retarget_lock_acquire_recursive
+                0x08003450        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+                0x08003450                __retarget_lock_acquire_recursive
  .text.__retarget_lock_release_recursive
-                0x08003474        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
-                0x08003474                __retarget_lock_release_recursive
+                0x08003454        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-lock.o)
+                0x08003454                __retarget_lock_release_recursive
  .text.startup.register_fini
-                0x08003478       0x14 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__call_atexit.o)
- .text.atexit   0x0800348c        0xc D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-atexit.o)
-                0x0800348c                atexit
+                0x08003458       0x14 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__call_atexit.o)
+ .text.atexit   0x0800346c        0xc D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-atexit.o)
+                0x0800346c                atexit
  .text.__libc_fini_array
-                0x08003498       0x28 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fini.o)
-                0x08003498                __libc_fini_array
+                0x08003478       0x28 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-fini.o)
+                0x08003478                __libc_fini_array
  .text.__register_exitproc
-                0x080034c0       0x80 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__atexit.o)
-                0x080034c0                __register_exitproc
+                0x080034a0       0x80 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__atexit.o)
+                0x080034a0                __register_exitproc
  *(.glue_7)
- .glue_7        0x08003540        0x0 linker stubs
+ .glue_7        0x08003520        0x0 linker stubs
  *(.glue_7t)
- .glue_7t       0x08003540        0x0 linker stubs
+ .glue_7t       0x08003520        0x0 linker stubs
  *(.eh_frame)
- .eh_frame      0x08003540        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .eh_frame      0x08003520        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  *(.init)
- .init          0x08003540        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x08003540                _init
- .init          0x08003544        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+ .init          0x08003520        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x08003520                _init
+ .init          0x08003524        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.fini)
- .fini          0x0800354c        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
-                0x0800354c                _fini
- .fini          0x08003550        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
-                0x08003558                        . = ALIGN (0x4)
-                0x08003558                        _etext = .
+ .fini          0x0800352c        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x0800352c                _fini
+ .fini          0x08003530        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x08003538                        . = ALIGN (0x4)
+                0x08003538                        _etext = .
 
-.vfp11_veneer   0x08003558        0x0
- .vfp11_veneer  0x08003558        0x0 linker stubs
+.vfp11_veneer   0x08003538        0x0
+ .vfp11_veneer  0x08003538        0x0 linker stubs
 
-.v4_bx          0x08003558        0x0
- .v4_bx         0x08003558        0x0 linker stubs
+.v4_bx          0x08003538        0x0
+ .v4_bx         0x08003538        0x0 linker stubs
 
-.iplt           0x08003558        0x0
- .iplt          0x08003558        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.iplt           0x08003538        0x0
+ .iplt          0x08003538        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.rodata         0x08003558       0x5c
-                0x08003558                        . = ALIGN (0x4)
+.rodata         0x08003538       0x5c
+                0x08003538                        . = ALIGN (0x4)
  *(.rodata)
  *(.rodata*)
  .rodata.str1.4
-                0x08003558       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x08003538       0x20 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
                                   0x8 (size before relaxing)
  .rodata.LEDTask_attributes
-                0x08003578       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
-                0x08003578                LEDTask_attributes
+                0x08003558       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+                0x08003558                LEDTask_attributes
  .rodata.APBPrescTable
-                0x0800359c        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
-                0x0800359c                APBPrescTable
+                0x0800357c        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
+                0x0800357c                APBPrescTable
  .rodata.AHBPrescTable
-                0x080035a4       0x10 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
-                0x080035a4                AHBPrescTable
+                0x08003584       0x10 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
+                0x08003584                AHBPrescTable
  .rodata.vTaskStartScheduler.str1.4
-                0x080035b4        0x5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+                0x08003594        0x5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
  .rodata.prvCheckForValidListAndQueue.str1.4
-                0x080035b4        0x5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x08003594        0x5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
  .rodata.xTimerCreateTimerTask.str1.4
-                0x080035b4        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
-                0x080035bc                        . = ALIGN (0x4)
+                0x08003594        0x8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+                0x0800359c                        . = ALIGN (0x4)
 
-.ARM.extab      0x080035b4        0x0
-                0x080035b4                        . = ALIGN (0x4)
+.ARM.extab      0x08003594        0x0
+                0x08003594                        . = ALIGN (0x4)
  *(.ARM.extab* .gnu.linkonce.armextab.*)
-                0x080035b4                        . = ALIGN (0x4)
+                0x08003594                        . = ALIGN (0x4)
 
-.ARM            0x080035b4        0x8
-                0x080035b4                        . = ALIGN (0x4)
-                0x080035b4                        __exidx_start = .
+.ARM            0x08003594        0x8
+                0x08003594                        . = ALIGN (0x4)
+                0x08003594                        __exidx_start = .
  *(.ARM.exidx*)
- .ARM.exidx     0x080035b4        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
+ .ARM.exidx     0x08003594        0x8 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-memcpy.o)
  .ARM.exidx.text.__udivmoddi4
-                0x080035bc        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x0800359c        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
                                   0x8 (size before relaxing)
-                0x080035bc                        __exidx_end = .
-                0x080035bc                        . = ALIGN (0x4)
+                0x0800359c                        __exidx_end = .
+                0x0800359c                        . = ALIGN (0x4)
 
-.preinit_array  0x080035bc        0x0
-                0x080035bc                        . = ALIGN (0x4)
-                0x080035bc                        PROVIDE (__preinit_array_start = .)
+.preinit_array  0x0800359c        0x0
+                0x0800359c                        . = ALIGN (0x4)
+                0x0800359c                        PROVIDE (__preinit_array_start = .)
  *(.preinit_array*)
-                0x080035bc                        PROVIDE (__preinit_array_end = .)
-                0x080035bc                        . = ALIGN (0x4)
+                0x0800359c                        PROVIDE (__preinit_array_end = .)
+                0x0800359c                        . = ALIGN (0x4)
 
-.init_array     0x080035bc        0x8
-                0x080035bc                        . = ALIGN (0x4)
-                0x080035bc                        PROVIDE (__init_array_start = .)
+.init_array     0x0800359c        0x8
+                0x0800359c                        . = ALIGN (0x4)
+                0x0800359c                        PROVIDE (__init_array_start = .)
  *(SORT_BY_NAME(.init_array.*))
  .init_array.00000
-                0x080035bc        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__call_atexit.o)
+                0x0800359c        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libg.a(libc_a-__call_atexit.o)
  *(.init_array*)
- .init_array    0x080035c0        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x080035c4                        PROVIDE (__init_array_end = .)
-                0x080035c4                        . = ALIGN (0x4)
+ .init_array    0x080035a0        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x080035a4                        PROVIDE (__init_array_end = .)
+                0x080035a4                        . = ALIGN (0x4)
 
-.fini_array     0x080035c4        0x4
-                0x080035c4                        . = ALIGN (0x4)
-                0x080035c4                        PROVIDE (__fini_array_start = .)
+.fini_array     0x080035a4        0x4
+                0x080035a4                        . = ALIGN (0x4)
+                0x080035a4                        PROVIDE (__fini_array_start = .)
  *(SORT_BY_NAME(.fini_array.*))
  *(.fini_array*)
- .fini_array    0x080035c4        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
-                0x080035c8                        PROVIDE (__fini_array_end = .)
-                0x080035c8                        . = ALIGN (0x4)
-                0x080035c8                        _sidata = LOADADDR (.data)
+ .fini_array    0x080035a4        0x4 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x080035a8                        PROVIDE (__fini_array_end = .)
+                0x080035a8                        . = ALIGN (0x4)
+                0x080035a8                        _sidata = LOADADDR (.data)
 
-.rel.dyn        0x080035c8        0x0
- .rel.iplt      0x080035c8        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rel.dyn        0x080035a8        0x0
+ .rel.iplt      0x080035a8        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.data           0x20000000       0x14 load address 0x080035c8
+.data           0x20000000       0x14 load address 0x080035a8
                 0x20000000                        . = ALIGN (0x4)
                 0x20000000                        _sdata = .
  *(.data)
@@ -2339,19 +2337,19 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtn.o
  *(.RamFunc*)
                 0x20000014                        . = ALIGN (0x4)
                 0x20000014                        _edata = .
-                0x080035dc                        _siccmram = LOADADDR (.ccmram)
+                0x080035bc                        _siccmram = LOADADDR (.ccmram)
 
 .tm_clone_table
-                0x20000014        0x0 load address 0x080035dc
+                0x20000014        0x0 load address 0x080035bc
  .tm_clone_table
                 0x20000014        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
  .tm_clone_table
                 0x20000014        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtend.o
 
-.igot.plt       0x20000014        0x0 load address 0x080035dc
+.igot.plt       0x20000014        0x0 load address 0x080035bc
  .igot.plt      0x20000014        0x0 D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.ccmram         0x10000000        0x0 load address 0x080035dc
+.ccmram         0x10000000        0x0 load address 0x080035bc
                 0x10000000                        . = ALIGN (0x4)
                 0x10000000                        _sccmram = .
  *(.ccmram)
@@ -2579,51 +2577,51 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/
 LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/lib/thumb/v7e-m+fp/hard\libm.a
 LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc.a
 
-.debug_info     0x00000000    0x184f9
- .debug_info    0x00000000      0x41b CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
- .debug_info    0x0000041b      0x423 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
- .debug_info    0x0000083e      0xcf1 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
- .debug_info    0x0000152f      0x4bf CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_info    0x000019ee      0xc7e CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
- .debug_info    0x0000266c      0x6b5 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_info    0x00002d21      0x527 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
- .debug_info    0x00003248       0x30 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
- .debug_info    0x00003278      0x9d0 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_info    0x00003c48      0xfe3 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_info    0x00004c2b      0x704 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_info    0x0000532f      0xa81 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .debug_info    0x00005db0     0x3c53 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
- .debug_info    0x00009a03     0x1ade CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
- .debug_info    0x0000b4e1     0x4e87 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
- .debug_info    0x00010368      0x2bf CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
- .debug_info    0x00010627      0x55a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
- .debug_info    0x00010b81      0x5e2 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
- .debug_info    0x00011163     0x27a8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- .debug_info    0x0001390b     0x30da CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- .debug_info    0x000169e5     0x1b14 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+.debug_info     0x00000000    0x184e8
+ .debug_info    0x00000000      0x51f CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+ .debug_info    0x0000051f      0x423 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
+ .debug_info    0x00000942      0xbdc CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+ .debug_info    0x0000151e      0x4bf CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_info    0x000019dd      0xc7e CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
+ .debug_info    0x0000265b      0x6b5 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_info    0x00002d10      0x527 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
+ .debug_info    0x00003237       0x30 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
+ .debug_info    0x00003267      0x9d0 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_info    0x00003c37      0xfe3 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_info    0x00004c1a      0x704 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_info    0x0000531e      0xa81 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_info    0x00005d9f     0x3c53 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+ .debug_info    0x000099f2     0x1ade CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+ .debug_info    0x0000b4d0     0x4e87 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .debug_info    0x00010357      0x2bf CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+ .debug_info    0x00010616      0x55a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+ .debug_info    0x00010b70      0x5e2 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+ .debug_info    0x00011152     0x27a8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .debug_info    0x000138fa     0x30da CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ .debug_info    0x000169d4     0x1b14 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
 
-.debug_abbrev   0x00000000     0x31e6
- .debug_abbrev  0x00000000      0x15c CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
- .debug_abbrev  0x0000015c      0x164 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
- .debug_abbrev  0x000002c0      0x27e CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
- .debug_abbrev  0x0000053e      0x120 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_abbrev  0x0000065e      0x232 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
- .debug_abbrev  0x00000890      0x186 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_abbrev  0x00000a16      0x11e CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
- .debug_abbrev  0x00000b34       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
- .debug_abbrev  0x00000b58      0x240 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_abbrev  0x00000d98      0x391 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_abbrev  0x00001129      0x202 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_abbrev  0x0000132b      0x2c7 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .debug_abbrev  0x000015f2      0x271 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
- .debug_abbrev  0x00001863      0x26f CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
- .debug_abbrev  0x00001ad2      0x5fb CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
- .debug_abbrev  0x000020cd      0x10a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
- .debug_abbrev  0x000021d7      0x293 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
- .debug_abbrev  0x0000246a      0x26c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
- .debug_abbrev  0x000026d6      0x3ea CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- .debug_abbrev  0x00002ac0      0x3a5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- .debug_abbrev  0x00002e65      0x381 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+.debug_abbrev   0x00000000     0x3244
+ .debug_abbrev  0x00000000      0x1d9 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+ .debug_abbrev  0x000001d9      0x164 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
+ .debug_abbrev  0x0000033d      0x25f CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+ .debug_abbrev  0x0000059c      0x120 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_abbrev  0x000006bc      0x232 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
+ .debug_abbrev  0x000008ee      0x186 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_abbrev  0x00000a74      0x11e CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
+ .debug_abbrev  0x00000b92       0x24 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
+ .debug_abbrev  0x00000bb6      0x240 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_abbrev  0x00000df6      0x391 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_abbrev  0x00001187      0x202 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_abbrev  0x00001389      0x2c7 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_abbrev  0x00001650      0x271 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+ .debug_abbrev  0x000018c1      0x26f CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+ .debug_abbrev  0x00001b30      0x5fb CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .debug_abbrev  0x0000212b      0x10a CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+ .debug_abbrev  0x00002235      0x293 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+ .debug_abbrev  0x000024c8      0x26c CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+ .debug_abbrev  0x00002734      0x3ea CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .debug_abbrev  0x00002b1e      0x3a5 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ .debug_abbrev  0x00002ec3      0x381 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
 
 .debug_loclists
                 0x00000000     0xcbd1
@@ -2751,34 +2749,34 @@ LOAD D:/clion_env/bin/../lib/gcc/arm-none-eabi/14.3.1/thumb/v7e-m+fp/hard\libgcc
  .debug_rnglists
                 0x00000dc5       0xb0 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
 
-.debug_line     0x00000000    0x11bae
- .debug_line    0x00000000      0x1df CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
- .debug_line    0x000001df      0x1b2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
- .debug_line    0x00000391      0x3f6 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
- .debug_line    0x00000787      0x192 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
- .debug_line    0x00000919      0x2e9 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
- .debug_line    0x00000c02      0x23f CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
- .debug_line    0x00000e41      0x24d CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
- .debug_line    0x0000108e       0x7a CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
- .debug_line    0x00001108      0x57f CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
- .debug_line    0x00001687      0x842 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
- .debug_line    0x00001ec9      0x6f5 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
- .debug_line    0x000025be      0xbc2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
- .debug_line    0x00003180     0x4699 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
- .debug_line    0x00007819     0x19f7 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
- .debug_line    0x00009210     0x2c39 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
- .debug_line    0x0000be49      0x355 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
- .debug_line    0x0000c19e      0x5be CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
- .debug_line    0x0000c75c      0x727 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
- .debug_line    0x0000ce83     0x1a80 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
- .debug_line    0x0000e903     0x25b8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
- .debug_line    0x00010ebb      0xcf3 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+.debug_line     0x00000000    0x11c37
+ .debug_line    0x00000000      0x285 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
+ .debug_line    0x00000285      0x1b2 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
+ .debug_line    0x00000437      0x3d9 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+ .debug_line    0x00000810      0x192 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
+ .debug_line    0x000009a2      0x2e9 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
+ .debug_line    0x00000c8b      0x23f CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
+ .debug_line    0x00000eca      0x24d CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj
+ .debug_line    0x00001117       0x7a CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
+ .debug_line    0x00001191      0x57f CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj
+ .debug_line    0x00001710      0x842 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj
+ .debug_line    0x00001f52      0x6f5 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj
+ .debug_line    0x00002647      0xbc2 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj
+ .debug_line    0x00003209     0x4699 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj
+ .debug_line    0x000078a2     0x19f7 CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj
+ .debug_line    0x00009299     0x2c39 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj
+ .debug_line    0x0000bed2      0x355 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj
+ .debug_line    0x0000c227      0x5be CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj
+ .debug_line    0x0000c7e5      0x727 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj
+ .debug_line    0x0000cf0c     0x1a80 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj
+ .debug_line    0x0000e98c     0x25b8 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj
+ .debug_line    0x00010f44      0xcf3 CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
 
 .debug_str      0x00000000     0x6640
  .debug_str     0x00000000     0x6640 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj
-                                0x782 (size before relaxing)
+                                0x7db (size before relaxing)
  .debug_str     0x00006640      0x3a1 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj
- .debug_str     0x00006640      0xb13 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
+ .debug_str     0x00006640      0xab0 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj
  .debug_str     0x00006640      0x7ce CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj
  .debug_str     0x00006640      0xe72 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj
  .debug_str     0x00006640      0x781 CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj
