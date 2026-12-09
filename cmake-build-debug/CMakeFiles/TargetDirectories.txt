@@ -1,0 +1,3 @@
+D:/STM32/FreeRTOS_Learn/cmake-build-debug/CMakeFiles/FreeRTOS_Learn.elf.dir
+D:/STM32/FreeRTOS_Learn/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/STM32/FreeRTOS_Learn/cmake-build-debug/CMakeFiles/rebuild_cache.dir
