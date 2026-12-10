@@ -27,6 +27,8 @@
 /* USER CODE BEGIN Includes */
 #include "usart.h"
 #include <stdio.h>
+#include "bsp_can.h"
+
 
 /* USER CODE END Includes */
 
@@ -193,9 +195,11 @@ void StartCountTask(void *argument)
 {
   /* USER CODE BEGIN StartCountTask */
   /* Infinite loop */
+  uint8_t cmd[1] = {0xA2};
   for(;;)
   {
     osDelay(1);
+    BSP_CAN_Send(0x101, cmd, 1);
     task_count ++;
     osDelay(100);
   }
@@ -213,18 +217,20 @@ void StartDebugTask(void *argument)
 {
   /* USER CODE BEGIN StartDebugTask */
   /* Infinite loop */
+  CAN_RxMonitor_t snapshot;
   for(;;)
   {
     osDelay(1);
     if (huart5.gState == HAL_UART_STATE_READY)
     {
+      BSP_CAN_GetRxMonitor(&snapshot);
       int len = snprintf(
           (char *)uart5_tx_buf,
           sizeof(uart5_tx_buf),
-          "Tick:%lu LED:%lu Count:%lu\r\n",
-          (unsigned long)osKernelGetTickCount(),
-          (unsigned long)led_count,
-          (unsigned long)task_count
+          "CAN RX:%lu ID:0x%03lX DLC:%u\r\n",
+          (unsigned long)snapshot.rx_count,
+          (unsigned long)snapshot.id,
+          (unsigned int)snapshot.dlc
       );
 
       if (len > 0 && len < sizeof(uart5_tx_buf))

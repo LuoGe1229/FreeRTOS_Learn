@@ -26,7 +26,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "bsp_can.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -95,7 +95,9 @@ int main(void)
   MX_UART5_Init();
   MX_CAN1_Init();
   /* USER CODE BEGIN 2 */
-
+  if (BSP_CAN_Init() != HAL_OK) {
+    Error_Handler();
+  }
   /* USER CODE END 2 */
 
   /* Init scheduler */
