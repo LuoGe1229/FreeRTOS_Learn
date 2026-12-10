@@ -49,11 +49,33 @@ cmake_ninja_workdir = D$:/STM32/FreeRTOS_Learn/cmake-build-debug/
 
 build cmake_object_order_depends_target_FreeRTOS_Learn.elf: phony || .
 
+build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/can.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Core/Src/can.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\can.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
+  TARGET_COMPILE_PDB = CMakeFiles\FreeRTOS_Learn.elf.dir\
+  TARGET_PDB = FreeRTOS_Learn.elf.pdb
+
+build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/dma.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Core/Src/dma.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\dma.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
+  TARGET_COMPILE_PDB = CMakeFiles\FreeRTOS_Learn.elf.dir\
+  TARGET_PDB = FreeRTOS_Learn.elf.pdb
+
 build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Core/Src/freertos.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\freertos.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -64,7 +86,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj: C_COMPILER__FreeRTO
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\gpio.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -75,7 +97,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj: C_COMPILER__FreeRTO
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\main.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -86,7 +108,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj: C_COMP
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\stm32f4xx_hal_msp.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -97,7 +119,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.ob
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\stm32f4xx_hal_timebase_tim.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -108,7 +130,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj: C_COMPILER_
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\stm32f4xx_it.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -119,7 +141,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/syscalls.c.obj: C_COMPILER__Fre
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\syscalls.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -130,7 +152,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/sysmem.c.obj: C_COMPILER__FreeR
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\sysmem.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -141,7 +163,18 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj: C_COMPI
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\system_stm32f4xx.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
+  TARGET_COMPILE_PDB = CMakeFiles\FreeRTOS_Learn.elf.dir\
+  TARGET_PDB = FreeRTOS_Learn.elf.pdb
+
+build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/usart.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Core/Src/usart.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src\usart.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Src
@@ -152,7 +185,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Startup\startup_stm32f405rgtx.s.obj.d
-  FLAGS = -g -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -x assembler-with-cpp -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -x assembler-with-cpp -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Core\Startup
@@ -163,7 +196,18 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
+  TARGET_COMPILE_PDB = CMakeFiles\FreeRTOS_Learn.elf.dir\
+  TARGET_PDB = FreeRTOS_Learn.elf.pdb
+
+build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_can.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -174,7 +218,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_cortex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -185,7 +229,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -196,7 +240,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_dma_ex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -207,7 +251,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_exti.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -218,7 +262,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -229,7 +273,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -240,7 +284,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_flash_ramfunc.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -251,7 +295,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_gpio.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -262,7 +306,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -273,7 +317,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_pwr_ex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -284,7 +328,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -295,7 +339,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_rcc_ex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -306,7 +350,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -317,7 +361,18 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_tim_ex.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
+  OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
+  OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
+  TARGET_COMPILE_PDB = CMakeFiles\FreeRTOS_Learn.elf.dir\
+  TARGET_PDB = FreeRTOS_Learn.elf.pdb
+
+build CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj: C_COMPILER__FreeRTOS_Learn.2eelf_unscanned_Debug D$:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c || cmake_object_order_depends_target_FreeRTOS_Learn.elf
+  CONFIG = Debug
+  DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
+  DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src\stm32f4xx_hal_uart.c.obj.d
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Drivers\STM32F4xx_HAL_Driver\Src
@@ -328,7 +383,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2\cmsis_os2.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\CMSIS_RTOS_V2
@@ -339,7 +394,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\croutine.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -350,7 +405,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\event_groups.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -361,7 +416,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\list.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -372,7 +427,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM4F\port.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\portable\GCC\ARM_CM4F
@@ -383,7 +438,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang\heap_4.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\portable\MemMang
@@ -394,7 +449,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\queue.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -405,7 +460,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\stream_buffer.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -416,7 +471,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\tasks.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -427,7 +482,7 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
   CONFIG = Debug
   DEFINES = -DDEBUG -DSTM32F405xx -DUSE_HAL_DRIVER
   DEP_FILE = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source\timers.c.obj.d
-  FLAGS = -g -std=gnu11 -fdiagnostics-color=always -mfloat-abi=hard -mfpu=fpv4-sp-d16 -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g -std=gnu11 -fdiagnostics-color=always -mcpu=cortex-m4 -mthumb -mthumb-interwork -ffunction-sections -fdata-sections -fno-common -fmessage-length=0 -Og -g
   INCLUDES = -ID:/STM32/FreeRTOS_Learn/Core/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc -ID:/STM32/FreeRTOS_Learn/Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/include -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -ID:/STM32/FreeRTOS_Learn/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Device/ST/STM32F4xx/Include -ID:/STM32/FreeRTOS_Learn/Drivers/CMSIS/Include
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   OBJECT_FILE_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir\Middlewares\Third_Party\FreeRTOS\Source
@@ -442,10 +497,10 @@ build CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/
 #############################################
 # Link the executable FreeRTOS_Learn.elf
 
-build FreeRTOS_Learn.elf: C_EXECUTABLE_LINKER__FreeRTOS_Learn.2eelf_Debug CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/syscalls.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/sysmem.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
+build FreeRTOS_Learn.elf: C_EXECUTABLE_LINKER__FreeRTOS_Learn.2eelf_Debug CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/can.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/dma.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/freertos.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/gpio.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/main.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_msp.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_hal_timebase_tim.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/stm32f4xx_it.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/syscalls.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/sysmem.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/system_stm32f4xx.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Src/usart.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Core/Startup/startup_stm32f405rgtx.s.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_can.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_cortex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_dma_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_exti.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_flash_ramfunc.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_gpio.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_pwr_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_rcc_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_tim_ex.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Drivers/STM32F4xx_HAL_Driver/Src/stm32f4xx_hal_uart.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2/cmsis_os2.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/croutine.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/event_groups.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/list.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F/port.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/portable/MemMang/heap_4.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/queue.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/stream_buffer.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/tasks.c.obj CMakeFiles/FreeRTOS_Learn.elf.dir/Middlewares/Third_Party/FreeRTOS/Source/timers.c.obj
   CONFIG = Debug
-  FLAGS = -g
-  LINK_FLAGS = -mfloat-abi=hard -mfpu=fpv4-sp-d16 -Wl,-gc-sections,--print-memory-usage,-Map=D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.map -mcpu=cortex-m4 -mthumb -mthumb-interwork -T D:/STM32/FreeRTOS_Learn/STM32F405RGTX_FLASH.ld
+  FLAGS = -mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard -g
+  LINK_FLAGS = -Wl,-gc-sections,--print-memory-usage,-Map=D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.map -mcpu=cortex-m4 -mthumb -mthumb-interwork -T D:/STM32/FreeRTOS_Learn/STM32F405RGTX_FLASH.ld
   OBJECT_DIR = CMakeFiles\FreeRTOS_Learn.elf.dir
   POST_BUILD = C:\WINDOWS\system32\cmd.exe /C "cd /D D:\STM32\FreeRTOS_Learn\cmake-build-debug && arm-none-eabi-objcopy -Oihex D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.elf D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.hex && arm-none-eabi-objcopy -Obinary D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.elf D:/STM32/FreeRTOS_Learn/cmake-build-debug/FreeRTOS_Learn.bin"
   PRE_LINK = cd .

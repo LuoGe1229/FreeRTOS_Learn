@@ -25,6 +25,8 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "usart.h"
+#include <stdio.h>
 
 /* USER CODE END Includes */
 
@@ -45,6 +47,10 @@
 
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN Variables */
+volatile uint32_t task_count = 0;
+volatile uint32_t led_count = 0;
+
+static uint8_t uart5_tx_buf[128];
 
 /* USER CODE END Variables */
 /* Definitions for LEDTask */
@@ -54,6 +60,20 @@ const osThreadAttr_t LEDTask_attributes = {
   .stack_size = 128 * 4,
   .priority = (osPriority_t) osPriorityNormal,
 };
+/* Definitions for CountTask */
+osThreadId_t CountTaskHandle;
+const osThreadAttr_t CountTask_attributes = {
+  .name = "CountTask",
+  .stack_size = 128 * 4,
+  .priority = (osPriority_t) osPriorityNormal,
+};
+/* Definitions for DebugTask */
+osThreadId_t DebugTaskHandle;
+const osThreadAttr_t DebugTask_attributes = {
+  .name = "DebugTask",
+  .stack_size = 512 * 4,
+  .priority = (osPriority_t) osPriorityNormal,
+};
 
 /* Private function prototypes -----------------------------------------------*/
 /* USER CODE BEGIN FunctionPrototypes */
@@ -61,6 +81,8 @@ const osThreadAttr_t LEDTask_attributes = {
 /* USER CODE END FunctionPrototypes */
 
 void StartLEDTask(void *argument);
+void StartCountTask(void *argument);
+void StartDebugTask(void *argument);
 
 void MX_FREERTOS_Init(void); /* (MISRA C 2004 rule 8.1) */
 
@@ -123,6 +145,12 @@ void MX_FREERTOS_Init(void) {
   /* creation of LEDTask */
   LEDTaskHandle = osThreadNew(StartLEDTask, NULL, &LEDTask_attributes);
 
+  /* creation of CountTask */
+  CountTaskHandle = osThreadNew(StartCountTask, NULL, &CountTask_attributes);
+
+  /* creation of DebugTask */
+  DebugTaskHandle = osThreadNew(StartDebugTask, NULL, &DebugTask_attributes);
+
   /* USER CODE BEGIN RTOS_THREADS */
   /* add threads, ... */
   /* USER CODE END RTOS_THREADS */
@@ -148,9 +176,70 @@ void StartLEDTask(void *argument)
   {
     osDelay(1);
     HAL_GPIO_TogglePin(GPIOC,GPIO_PIN_5);
+    led_count++;
     osDelay(500);
   }
   /* USER CODE END StartLEDTask */
+}
+
+/* USER CODE BEGIN Header_StartCountTask */
+/**
+* @brief Function implementing the CountTask thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_StartCountTask */
+void StartCountTask(void *argument)
+{
+  /* USER CODE BEGIN StartCountTask */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+    task_count ++;
+    osDelay(100);
+  }
+  /* USER CODE END StartCountTask */
+}
+
+/* USER CODE BEGIN Header_StartDebugTask */
+/**
+* @brief Function implementing the DebugTask thread.
+* @param argument: Not used
+* @retval None
+*/
+/* USER CODE END Header_StartDebugTask */
+void StartDebugTask(void *argument)
+{
+  /* USER CODE BEGIN StartDebugTask */
+  /* Infinite loop */
+  for(;;)
+  {
+    osDelay(1);
+    if (huart5.gState == HAL_UART_STATE_READY)
+    {
+      int len = snprintf(
+          (char *)uart5_tx_buf,
+          sizeof(uart5_tx_buf),
+          "Tick:%lu LED:%lu Count:%lu\r\n",
+          (unsigned long)osKernelGetTickCount(),
+          (unsigned long)led_count,
+          (unsigned long)task_count
+      );
+
+      if (len > 0 && len < sizeof(uart5_tx_buf))
+      {
+        HAL_UART_Transmit_DMA(
+            &huart5,
+            uart5_tx_buf,
+            (uint16_t)len
+        );
+      }
+    }
+    osDelay(1000);
+
+  }
+  /* USER CODE END StartDebugTask */
 }
 
 /* Private application code --------------------------------------------------*/

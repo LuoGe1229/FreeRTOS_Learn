@@ -26,7 +26,7 @@ CMAKE_ASM_COMPILER_AR:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ar.exe
 CMAKE_ASM_COMPILER_RANLIB:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ranlib.exe
 
 //Flags used by the ASM compiler during all build types.
-CMAKE_ASM_FLAGS:STRING=
+CMAKE_ASM_FLAGS:STRING=-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 
 //Flags used by the ASM compiler during DEBUG builds.
 CMAKE_ASM_FLAGS_DEBUG:STRING=-g
@@ -56,7 +56,7 @@ CMAKE_CXX_COMPILER_AR:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ar.exe
 CMAKE_CXX_COMPILER_RANLIB:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ranlib.exe
 
 //Flags used by the CXX compiler during all build types.
-CMAKE_CXX_FLAGS:STRING=
+CMAKE_CXX_FLAGS:STRING=-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 
 //Flags used by the CXX compiler during DEBUG builds.
 CMAKE_CXX_FLAGS_DEBUG:STRING=-g
@@ -79,7 +79,7 @@ CMAKE_C_COMPILER_AR:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ar.exe
 CMAKE_C_COMPILER_RANLIB:FILEPATH=D:/clion_env/bin/arm-none-eabi-gcc-ranlib.exe
 
 //Flags used by the C compiler during all build types.
-CMAKE_C_FLAGS:STRING=
+CMAKE_C_FLAGS:STRING=-mcpu=cortex-m4 -mthumb -mfpu=fpv4-sp-d16 -mfloat-abi=hard
 
 //Flags used by the C compiler during DEBUG builds.
 CMAKE_C_FLAGS_DEBUG:STRING=-g

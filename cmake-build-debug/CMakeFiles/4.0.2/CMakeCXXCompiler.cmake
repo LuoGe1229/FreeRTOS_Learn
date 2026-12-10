@@ -90,7 +90,7 @@ endif()
 
 
 
-set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "D:/clion_env/arm-none-eabi/include/c++/14.3.1;D:/clion_env/arm-none-eabi/include/c++/14.3.1/arm-none-eabi;D:/clion_env/arm-none-eabi/include/c++/14.3.1/backward;D:/clion_env/lib/gcc/arm-none-eabi/14.3.1/include;D:/clion_env/lib/gcc/arm-none-eabi/14.3.1/include-fixed;D:/clion_env/arm-none-eabi/include")
+set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "D:/clion_env/arm-none-eabi/include/c++/14.3.1;D:/clion_env/arm-none-eabi/include/c++/14.3.1/arm-none-eabi/thumb/v7e-m+fp/hard;D:/clion_env/arm-none-eabi/include/c++/14.3.1/backward;D:/clion_env/lib/gcc/arm-none-eabi/14.3.1/include;D:/clion_env/lib/gcc/arm-none-eabi/14.3.1/include-fixed;D:/clion_env/arm-none-eabi/include")
 set(CMAKE_CXX_IMPLICIT_LINK_LIBRARIES "")
 set(CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES "")
 set(CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")
