@@ -10,6 +10,7 @@
 static CAN_RxMonitor_t can_rx_monitor = {0};
 
 volatile uint32_t can_rx_count = 0;
+static CAN_MotorFeedback_t motor1_feedback;
 
 HAL_StatusTypeDef BSP_CAN_Init(void) {
     CAN_FilterTypeDef filter = {};
@@ -42,33 +43,107 @@ HAL_StatusTypeDef BSP_CAN_Init(void) {
 }
 
 
+static int32_t CAN_ReadInt32LE(
+    const uint8_t *data)
+{
+    uint32_t value =
+          (uint32_t)data[0]
+        | ((uint32_t)data[1] << 8)
+        | ((uint32_t)data[2] << 16)
+        | ((uint32_t)data[3] << 24);
+
+    return (int32_t)value;
+}
+
 void HAL_CAN_RxFifo0MsgPendingCallback(
-    CAN_HandleTypeDef* hcan) {
-    CAN_RxHeaderTypeDef rx_header;
-    uint8_t rx_data[8];
+    CAN_HandleTypeDef *hcan)
+{
+    CAN_RxHeaderTypeDef header;
+    uint8_t data[8];
 
-    if (hcan->Instance != CAN1) {
-        return ;
+    if (hcan != &hcan1)
+    {
+        return;
     }
+
     if (HAL_CAN_GetRxMessage(
-        &hcan1,
-        CAN_RX_FIFO0,
-        &rx_header,
-        rx_data)==HAL_OK) {
-        can_rx_count++;
-        can_rx_monitor.ide = rx_header.IDE;
-        can_rx_monitor.rtr = rx_header.RTR;
+            hcan,
+            CAN_RX_FIFO0,
+            &header,
+            data) != HAL_OK)
+    {
+        return;
+    }
 
-        can_rx_monitor.id =
-            (rx_header.IDE == CAN_ID_STD)
-            ? rx_header.StdId
-            : rx_header.ExtId;
+    if (header.IDE != CAN_ID_STD ||
+        header.RTR != CAN_RTR_DATA ||
+        header.StdId != 0x001 ||
+        header.DLC == 0 ||
+        header.DLC > 8)
+    {
+        return;
+    }
 
-        can_rx_monitor.dlc = rx_header.DLC;
+    uint32_t now = HAL_GetTick();
 
-        memcpy(can_rx_monitor.data, rx_data, 8);
+    switch (data[0])
+    {
+        case 0xA2:
+        case 0xC1:
+        {
+            if (header.DLC != 5)
+                break;
 
-        can_rx_monitor.rx_count++;
+            motor1_feedback.speed_raw =
+                CAN_ReadInt32LE(&data[1]);
+
+            motor1_feedback.speed_tick = now;
+            motor1_feedback.speed_valid = 1;
+            motor1_feedback.speed_count++;
+
+            break;
+        }
+
+        case 0xA1:
+        case 0xC0:
+        {
+            if (header.DLC != 5)
+                break;
+
+            motor1_feedback.current_raw =
+                CAN_ReadInt32LE(&data[1]);
+
+            motor1_feedback.current_tick = now;
+            motor1_feedback.current_valid = 1;
+            motor1_feedback.current_count++;
+
+            break;
+        }
+
+        case 0xAE:
+        case 0xCF:
+        {
+            if (header.DLC != 8)
+                break;
+
+            motor1_feedback.temperature = data[5];
+            motor1_feedback.mode = data[6];
+            motor1_feedback.fault = data[7];
+
+            if (data[7] != 0)
+            {
+                motor1_feedback.fault_latched |=
+                    data[7];
+            }
+
+            motor1_feedback.status_tick = now;
+            motor1_feedback.status_valid = 1;
+
+            break;
+        }
+
+        default:
+            break;
     }
 }
 
@@ -114,4 +189,19 @@ HAL_StatusTypeDef BSP_CAN_Send(
         tx_data,
         &tx_mailbox
     );
+}
+
+void BSP_CAN_GetMotorFeedback(
+    CAN_MotorFeedback_t *feedback)
+{
+    if (feedback == NULL)
+    {
+        return;
+    }
+
+    taskENTER_CRITICAL();
+
+    *feedback = motor1_feedback;
+
+    taskEXIT_CRITICAL();
 }

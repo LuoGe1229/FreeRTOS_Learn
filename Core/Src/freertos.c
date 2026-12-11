@@ -23,12 +23,15 @@
 #include "main.h"
 #include "cmsis_os.h"
 
+
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
 #include "usart.h"
 #include <stdio.h>
 #include "bsp_can.h"
-
+#include "motor.h"
+#include "pid.h"
+#include "motor_control.h"
 
 /* USER CODE END Includes */
 
@@ -53,6 +56,14 @@ volatile uint32_t task_count = 0;
 volatile uint32_t led_count = 0;
 
 static uint8_t uart5_tx_buf[128];
+
+static Motor_t motor1 = {
+  .id =1
+};
+
+static PID_t speed_pid;
+static float speed_output;
+
 
 /* USER CODE END Variables */
 /* Definitions for LEDTask */
@@ -195,13 +206,39 @@ void StartCountTask(void *argument)
 {
   /* USER CODE BEGIN StartCountTask */
   /* Infinite loop */
-  uint8_t cmd[1] = {0xA2};
-  for(;;)
+  uint32_t wake_time =
+        osKernelGetTickCount();
+
+  uint32_t cycle = 0;
+
+  for (;;)
   {
-    osDelay(1);
-    BSP_CAN_Send(0x101, cmd, 1);
-    task_count ++;
-    osDelay(100);
+    Motor_RequestSpeed(&motor1);
+
+    if ((cycle % 20U) == 0U)
+    {
+      Motor_GetStatus(&motor1);
+    }
+
+    if ((cycle % 10U) == 0U)
+    {
+      Motor_RequestCurrent(&motor1);
+    }
+
+    cycle++;
+
+    wake_time += 5U;
+
+    if (osDelayUntil(wake_time) != osOK)
+    {
+      wake_time =
+          osKernelGetTickCount();
+
+      osDelay(5U);
+
+      wake_time =
+          osKernelGetTickCount();
+    }
   }
   /* USER CODE END StartCountTask */
 }
@@ -218,20 +255,39 @@ void StartDebugTask(void *argument)
   /* USER CODE BEGIN StartDebugTask */
   /* Infinite loop */
   CAN_RxMonitor_t snapshot;
+  CAN_MotorFeedback_t fb;
+
+  BSP_CAN_GetMotorFeedback(&fb);
+
+  float speed = fb.speed_raw * 0.01f;
+
+  float current = fb.current_raw * 0.001f;
+
+  uint32_t speed_age =
+      HAL_GetTick() - fb.speed_tick;
   for(;;)
   {
-    osDelay(1);
     if (huart5.gState == HAL_UART_STATE_READY)
     {
       BSP_CAN_GetRxMonitor(&snapshot);
+      Motor_ParseFeedback(&motor1, &snapshot);
+
+      uint8_t online = Motor_IsOnline(&motor1, 300);
       int len = snprintf(
-          (char *)uart5_tx_buf,
-          sizeof(uart5_tx_buf),
-          "CAN RX:%lu ID:0x%03lX DLC:%u\r\n",
-          (unsigned long)snapshot.rx_count,
-          (unsigned long)snapshot.id,
-          (unsigned int)snapshot.dlc
-      );
+    (char *)uart5_tx_buf,
+    sizeof(uart5_tx_buf),
+
+    "V:%.2f I:%.3f "
+    "RX:%lu Age:%lu "
+    "Mode:%u Fault:%02X\r\n",
+
+    speed,
+    current,
+    (unsigned long)fb.speed_count,
+    (unsigned long)speed_age,
+    (unsigned int)fb.mode,
+    (unsigned int)fb.fault);
+
 
       if (len > 0 && len < sizeof(uart5_tx_buf))
       {
@@ -242,7 +298,7 @@ void StartDebugTask(void *argument)
         );
       }
     }
-    osDelay(1000);
+    osDelay(100);
 
   }
   /* USER CODE END StartDebugTask */
